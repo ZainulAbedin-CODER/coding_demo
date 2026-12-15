@@ -1,3 +1,4 @@
 # Coding_Demo
 This is my first GitHub Repository.
-AUTHOR : Zainul Abedin
+<br>
+Author: Zainul Abedin
