@@ -1,2 +1,4 @@
-# coding_demo
-coding for beginners
+# Coding_Demo
+Coding For Beginners
+AUTHOR : Zainul Abedin
+This is my first GitHub profile
